@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amorah Realty</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+body{
+font-family:'Inter',sans-serif;
+background:#050505;
+color:white;
+overflow-x:hidden;
+}
+header{
+position:fixed;
+top:0;
+width:100%;
+z-index:1000;
+padding:20px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(12px);
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+.logo{
+font-size:1.7rem;
+font-weight:900;
+color:#d4af37;
+letter-spacing:2px;
+}
+nav{
+display:flex;
+gap:30px;
+}
+nav a{
+color:#ddd;
+text-decoration:none;
+font-size:0.95rem;
+}
+.hero{
+position:relative;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+overflow:hidden;
+}
+.hero video{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+}
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.72);
+}
+.hero-content{
+position:relative;
+z-index:2;
+padding:20px;
+max-width:1000px;
+}
+.hero-content p.top{
+letter-spacing:6px;
+text-transform:uppercase;
+color:#d4af37;
+margin-bottom:20px;
+font-size:0.85rem;
+}
+.hero-content h1{
+font-size:5rem;
+line-height:1.05;
+margin-bottom:25px;
+font-weight:900;
+}
+.hero-content p.desc{
+font-size:1.2rem;
+line-height:1.8;
+color:#d0d0d0;
+max-width:800px;
+margin:auto;
+margin-bottom:40px;
+}
+.buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+.btn{
+padding:18px 35px;
+border-radius:50px;
+font-weight:700;
+font-size:1rem;
+border:none;
+cursor:pointer;
+transition:0.3s;
+}
+.btn.gold{
+background:#d4af37;
+color:black;
+}
+.btn.dark{
+background:transparent;
+border:1px solid rgba(255,255,255,0.25);
+color:white;
+}
+.section{
+padding:120px 7%;
+}
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+.section-title p{
+color:#d4af37;
+letter-spacing:5px;
+text-transform:uppercase;
+margin-bottom:15px;
+font-size:0.8rem;
+}
+.section-title h2{
+font-size:3.5rem;
+font-weight:900;
+}
+.stats{
+background:#0d0d0d;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+padding:60px 7%;
+text-align:center;
+gap:30px;
+}
+.stats h3{
+font-size:3rem;
+color:#d4af37;
+margin-bottom:10px;
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+.card{
+background:#111;
+border:1px solid rgba(255,255,255,0.08);
+border-radius:25px;
+overflow:hidden;
+transition:0.4s;
+}
+.card:hover{
+transform:translateY(-8px);
+}
+.card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+.card-content{
+padding:30px;
+}
+.card-content h3{
+font-size:1.8rem;
+margin-bottom:15px;
+}
+.card-content p{
+color:#b5b5b5;
+line-height:1.7;
+}
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+.about img{
+width:100%;
+border-radius:30px;
+height:650px;
+object-fit:cover;
+}
+.about-text h2{
+font-size:4rem;
+line-height:1.1;
+margin-bottom:25px;
+}
+.about-text p{
+line-height:1.9;
+color:#bcbcbc;
+font-size:1.1rem;
+margin-bottom:30px;
+}
+footer{
+padding:70px 7%;
+background:#0b0b0b;
+border-top:1px solid rgba(255,255,255,0.08);
+text-align:center;
+}
+footer p{
+color:#9d9d9d;
+margin-top:20px;
+}
+@media(max-width:900px){
+.hero-content h1{
+font-size:3rem;
+}
+.stats{
+grid-template-columns:repeat(2,1fr);
+}
+.about{
+grid-template-columns:1fr;
+}
+.about-text h2{
+font-size:2.7rem;
+}
+.section-title h2{
+font-size:2.5rem;
+}
+nav{
+display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">AMORAH REALTY</div>
+<nav>
+<a href="#">Home</a>
+<a href="#">Listings</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<video autoplay muted loop playsinline>
+<source src="hero-video.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<div class="hero-content">
+<p class="top">Luxury Real Estate In Abuja</p>
+
+<h1>Find Premium Homes & Investment Properties</h1>
+
+<p class="desc">
+Helping clients discover luxury homes, prime lands, and profitable real estate opportunities across Abuja and beyond.
+</p>
+
+<div class="buttons">
+<button class="btn gold">View Listings</button>
+<button class="btn dark">Book Consultation</button>
+</div>
+</div>
+</section>
+
+<section class="stats">
+<div>
+<h3>99+</h3>
+<p>Active Listings</p>
+</div>
+
+<div>
+<h3>100+</h3>
+<p>Satisfied Clients</p>
+</div>
+
+<div>
+<h3>8K+</h3>
+<p>Instagram Audience</p>
+</div>
+
+<div>
+<h3>Prime</h3>
+<p>Locations</p>
+</div>
+</section>
+
+<section class="section">
+<div class="section-title">
+<p>Featured Properties</p>
+<h2>Luxury Listings</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1400&auto=format&fit=crop">
+<div class="card-content">
+<h3>Modern Duplex</h3>
+<p>Luxury 4-bedroom duplex designed for comfort, elegance, and modern living.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?q=80&w=1400&auto=format&fit=crop">
+<div class="card-content">
+<h3>Luxury Smart Home</h3>
+<p>Premium architecture with smart features and high-end finishing.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1400&auto=format&fit=crop">
+<div class="card-content">
+<h3>Prime Land</h3>
+<p>Secure investment opportunities in fast-growing prime locations.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1400&auto=format&fit=crop">
+
+<div class="about-text">
+<p class="top" style="color:#d4af37;letter-spacing:5px;text-transform:uppercase;margin-bottom:15px;">About Amorah Realty</p>
+
+<h2>Premium Real Estate Experience</h2>
+
+<p>
+Amorah Realty specializes in helping buyers, investors, and homeowners secure premium properties in high-value locations. From luxury homes to profitable land investments, we provide a smooth and trusted real estate experience.
+</p>
+
+<div class="buttons" style="justify-content:flex-start;">
+<button class="btn gold">Contact Now</button>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+<h2 style="color:#d4af37;font-size:2rem;">AMORAH REALTY</h2>
+<p>07066353682 • Abuja, Nigeria</p>
+<p>© 2026 Amorah Realty. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
